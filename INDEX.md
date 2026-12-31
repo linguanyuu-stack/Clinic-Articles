@@ -1,7 +1,10 @@
 # 宜康中醫診所｜衛教文章總目錄（INDEX）
 
-本 repository（`linguanyuu-stack/Clinic-Articles`）集中管理宜康中醫診所四大主題之衛教文章、臨床實證報告、圖解素材與共用樣式資源。  
-舊來源 repo（`TCM-Clinic`、`Fat-Loss`、`Insomnia`）目前均保留原狀，未做任何刪除。
+本 repository（`linguanyuu-stack/Clinic-Articles`）採用「出版部與研究實驗室分離」架構，集中管理宜康中醫診所四大主題之**衛教文章、官網網頁、臨床實證報告成品、插圖成品與共用樣式資源**。  
+各主題之原始文獻 PDF（`papers/`）、產圖腳本（`_gen/`）與製作工具（`kit/`）皆保留於各自獨立的來源 repo：
+- **GERD / Cough / 官網主站**：`https://github.com/linguanyuu-stack/TCM-Clinic`
+- **Fat Loss 研究庫**：`https://github.com/linguanyuu-stack/Fat-Loss`
+- **Insomnia 研究與圖版製作庫**：`https://github.com/linguanyuu-stack/Insomnia`
 
 ---
 
@@ -13,8 +16,8 @@ Clinic-Articles/
 ├── content/
 │   ├── gerd/                # 胃食道逆流（GERD）文章與文獻核驗紀錄
 │   ├── cough/               # 慢性咳嗽（Cough）文章與臨床實證報告
-│   ├── fat-loss/            # 護肌減脂（Fat Loss）文章、官網頁、實證報告與參考文獻 PDF
-│   └── insomnia/            # 失眠（Insomnia）文章、官網頁、圖解讀本與插圖圖版
+│   ├── fat-loss/            # 護肌減脂（Fat Loss）文章、官網頁與實證報告成品
+│   └── insomnia/            # 失眠（Insomnia）文章、官網頁、圖解讀本與插圖成品
 └── INDEX.md                 # 本總目錄
 ```
 
@@ -85,7 +88,7 @@ Clinic-Articles/
 | 減重與骨骼肌代謝_臨床實證報告（PDF） | `content/fat-loss/減重與骨骼肌代謝_臨床實證報告.pdf` | 實證報告定稿 | `Fat-Loss/` |
 | 待調閱與全文二次核驗清單 | `content/fat-loss/待調閱清單.md` | 文獻追蹤 | `Fat-Loss/` |
 | 醫師專屬科普寫作語氣設定檔 | `content/fat-loss/醫師寫作語氣設定檔.md` | 寫作規範 | `Fat-Loss/clinic-articles/` |
-| 參考文獻 PDF（8 篇） | `content/fat-loss/papers/` | 參考文獻歸檔 | `Fat-Loss/papers/` |
+| 參考文獻 PDF（8 篇） | 保留於 `Fat-Loss/papers/` | 獨立研究庫（不重複收入） | [Fat-Loss repo](https://github.com/linguanyuu-stack/Fat-Loss) |
 
 ---
 
@@ -120,9 +123,9 @@ Clinic-Articles/
 | 重新認識失眠：給中醫師的由淺入深讀本（圖解版） | `content/insomnia/重新認識失眠_圖解版.html` | 定稿 | `Insomnia/` |
 | 重新認識失眠・民眾版 | `content/insomnia/重新認識失眠_民眾版.html` | 定稿 | `Insomnia/` |
 | 原始稿（醫師版 / 民眾版） | `content/insomnia/original.html`、`content/insomnia/public/source.html` | 原始稿歸檔 | `Insomnia/` |
-| 圖解版插圖（26 組 HTML/PNG + `_gen/`） | `content/insomnia/figs/` | 素材歸檔 | `Insomnia/figs/` |
-| 民眾版插圖（10 組 HTML/PNG + `_gen/`） | `content/insomnia/figs_public/` | 素材歸檔 | `Insomnia/figs_public/` |
-| 圖版製作工具與規範 | `content/insomnia/kit/` | 工具歸檔 | `Insomnia/kit/` |
+| 圖解版插圖（26 組 HTML/PNG 成品） | `content/insomnia/figs/` | 成品素材（產圖腳本在原 repo） | `Insomnia/figs/` |
+| 民眾版插圖（10 組 HTML/PNG 成品） | `content/insomnia/figs_public/` | 成品素材（產圖腳本在原 repo） | `Insomnia/figs_public/` |
+| 產圖腳本（`_gen/`）與製作工具（`kit/`） | 保留於 `Insomnia/` repo | 獨立研究／製作庫（不重複收入） | [Insomnia repo](https://github.com/linguanyuu-stack/Insomnia) |
 | Insomnia 專案索引 | `content/insomnia/00_Insomnia_專案索引.md` | 索引備份 | Google Drive |
 
 *(註：Google Drive 上另有 `Insomnia Ep.01` 動畫專案影片、字幕與 zip 備份檔，屬影音專案，未搬入此文章 repo。)*
