@@ -2,9 +2,11 @@
 
 本 repository（`linguanyuu-stack/Clinic-Articles`）採用「出版部與研究實驗室分離」架構，集中管理宜康中醫診所四大主題之**衛教文章、官網網頁、臨床實證報告成品、插圖成品與共用樣式資源**。  
 各主題之原始文獻 PDF（`papers/`）、產圖腳本（`_gen/`）與製作工具（`kit/`）皆保留於各自獨立的來源 repo：
-- **GERD / Cough / 官網主站**：`https://github.com/linguanyuu-stack/TCM-Clinic`
+- **GERD 研究庫**：`https://github.com/linguanyuu-stack/Gastro`
+- **Cough 研究庫**：`https://github.com/linguanyuu-stack/Respiratory`
 - **Fat Loss 研究庫**：`https://github.com/linguanyuu-stack/Fat-Loss`
 - **Insomnia 研究與圖版製作庫**：`https://github.com/linguanyuu-stack/Insomnia`
+- **官網主站**：`https://github.com/linguanyuu-stack/TCM-Clinic`
 
 ---
 
@@ -40,10 +42,10 @@ Clinic-Articles/
 
 | 標題 | 路徑 | 狀態 | 來源 |
 |---|---|---|---|
-| 胃食道逆流怎麼那麼難好？——明明吃了好幾年西藥，問題到底卡在哪？ | `content/gerd/01_胃食道逆流怎麼那麼難好_科普篇.md` | 草稿／科普完成（尚未轉官網 HTML） | `TCM-Clinic/clinic-articles/` |
-| 胃食道逆流很久了，難道不能小酌或吃甜的？——醫師的「80/20 快樂養胃」減害攻略 | `content/gerd/02_胃食道逆流能不能小酌吃甜_科普篇.md` | 草稿／科普完成（尚未轉官網 HTML） | `TCM-Clinic/clinic-articles/` |
-| 胃食道逆流科普篇｜文獻全文核驗紀錄（14 / 14 全數完成） | `content/gerd/待調閱清單_胃食道逆流.md` | 已核驗 | `TCM-Clinic/clinic-articles/` |
-| 胃食道逆流能不能小酌吃甜｜文獻全文核驗紀錄（10 / 10 全數完成） | `content/gerd/待調閱清單_胃食道逆流小酌吃甜.md` | 已核驗 | `TCM-Clinic/clinic-articles/` |
+| 胃食道逆流怎麼那麼難好？——明明吃了好幾年西藥，問題到底卡在哪？ | `content/gerd/01_胃食道逆流怎麼那麼難好_科普篇.md` | 草稿／科普完成（尚未轉官網 HTML） | [Gastro repo](https://github.com/linguanyuu-stack/Gastro)（`gerd/`） |
+| 胃食道逆流很久了，難道不能小酌或吃甜的？——醫師的「80/20 快樂養胃」減害攻略 | `content/gerd/02_胃食道逆流能不能小酌吃甜_科普篇.md` | 草稿／科普完成（尚未轉官網 HTML） | [Gastro repo](https://github.com/linguanyuu-stack/Gastro)（`gerd/`） |
+| 胃食道逆流科普篇｜文獻全文核驗紀錄（14 / 14 全數完成） | `content/gerd/待調閱清單_胃食道逆流.md` | 已核驗 | [Gastro repo](https://github.com/linguanyuu-stack/Gastro)（`gerd/`） |
+| 胃食道逆流能不能小酌吃甜｜文獻全文核驗紀錄（10 / 10 全數完成） | `content/gerd/待調閱清單_胃食道逆流小酌吃甜.md` | 已核驗 | [Gastro repo](https://github.com/linguanyuu-stack/Gastro)（`gerd/`） |
 
 ---
 
@@ -51,13 +53,13 @@ Clinic-Articles/
 
 | 標題 | 路徑 | 狀態 | 來源 |
 |---|---|---|---|
-| 為什麼咳嗽那麼難好？——當你的氣管「煙霧偵測器」壞掉了 | `content/cough/01-why-cough-is-so-hard-to-cure.md` | 草稿／科普完成 | `TCM-Clinic/reports/cough-evidence-report/articles/` |
-| 久咳不只是「很吵」而已：從漏尿、暈倒到肋骨裂開，咳嗽到底會牽連全身多少事？ | `content/cough/02-how-chronic-cough-affects-whole-body.md` | 草稿／科普完成 | `TCM-Clinic/reports/cough-evidence-report/articles/` |
-| 中醫看咳嗽：為什麼不是「有咳就壓」，更不是每個人都能喝同一罐止咳藥水？ | `content/cough/03-tcm-view-on-cough-and-antitussive-myths.md` | 草稿／科普完成 | `TCM-Clinic/reports/cough-evidence-report/articles/` |
-| 不吃藥也能少咳 41%？醫師教你的喉部自救術，以及難治性久咳的最新療法 | `content/cough/04-drug-free-cough-control-and-new-treatments.md` | 草稿／科普完成 | `TCM-Clinic/reports/cough-evidence-report/articles/` |
-| 咳嗽：生理病理、藥理進展與中西醫實證整合報告（HTML） | `content/cough/report.html` | 實證報告定稿 | `TCM-Clinic/reports/cough-evidence-report/` |
-| 咳嗽：生理病理、藥理進展與中西醫實證整合報告（PDF） | `content/cough/cough-evidence-report.pdf` | 實證報告定稿 | `TCM-Clinic/reports/cough-evidence-report/` |
-| 待調閱文獻清單（咳嗽臨床實證報告 v1.2） | `content/cough/待調閱清單.md` | 文獻追蹤 | `TCM-Clinic/reports/cough-evidence-report/` |
+| 為什麼咳嗽那麼難好？——當你的氣管「煙霧偵測器」壞掉了 | `content/cough/01-why-cough-is-so-hard-to-cure.md` | 草稿／科普完成 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/articles/`） |
+| 久咳不只是「很吵」而已：從漏尿、暈倒到肋骨裂開，咳嗽到底會牽連全身多少事？ | `content/cough/02-how-chronic-cough-affects-whole-body.md` | 草稿／科普完成 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/articles/`） |
+| 中醫看咳嗽：為什麼不是「有咳就壓」，更不是每個人都能喝同一罐止咳藥水？ | `content/cough/03-tcm-view-on-cough-and-antitussive-myths.md` | 草稿／科普完成 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/articles/`） |
+| 不吃藥也能少咳 41%？醫師教你的喉部自救術，以及難治性久咳的最新療法 | `content/cough/04-drug-free-cough-control-and-new-treatments.md` | 草稿／科普完成 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/articles/`） |
+| 咳嗽：生理病理、藥理進展與中西醫實證整合報告（HTML） | `content/cough/report.html` | 實證報告定稿 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/`） |
+| 咳嗽：生理病理、藥理進展與中西醫實證整合報告（PDF） | `content/cough/cough-evidence-report.pdf` | 實證報告定稿 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/`） |
+| 待調閱文獻清單（咳嗽臨床實證報告 v1.2） | `content/cough/待調閱清單.md` | 文獻追蹤 | [Respiratory repo](https://github.com/linguanyuu-stack/Respiratory)（`cough/`） |
 
 ---
 
